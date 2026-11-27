@@ -3,3 +3,4 @@
 
 .intro,.collection-heading>p,.ritual-copy>p:not(.eyebrow){font-size:16px}.filters button,.primary,.text-link{font-size:14px}.product-info p,.price{font-size:12px}.hero-note,.scene-tag,.journey-bottom,.footer-bottom{font-size:12px}.eyebrow{font-size:12px}.product-badge,.filters>span,.ritual-art>span{font-size:11px}@media(max-width:650px){.intro{font-size:14px}.hero-copy .eyebrow{font-size:10px}.hero-copy .primary{font-size:13px}.journey-bottom{font-size:9px}.scene-tag{font-size:10px}.product-info p,.price{font-size:12px}.eyebrow{font-size:11px}.collection-heading>p,.ritual-copy>p:not(.eyebrow){font-size:15px}.footer-bottom{font-size:10px}.filters button{font-size:13px;padding:9px 12px}}
 .header{position:fixed;background:#eeeae1eb;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.journey{height:320vh}@media(max-width:650px){.journey{height:285vh}}
